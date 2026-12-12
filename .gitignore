@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+cases*/
+runs/
+.DS_Store
