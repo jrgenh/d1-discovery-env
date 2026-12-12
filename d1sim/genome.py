@@ -1,4 +1,4 @@
-"""The fictional reference genome of a case: chromosomes, the marker grid, genes and tandem repeats."""
+"""The simulated reference genome of a case: chromosomes, the marker grid, genes and tandem repeats."""
 from __future__ import annotations
 
 import bisect

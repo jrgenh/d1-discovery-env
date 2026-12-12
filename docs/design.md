@@ -5,10 +5,10 @@ submissions are graded and how cases are generated and checked. The README has a
 
 ## 1. The task
 
-The agent is given ten clinics, D1 to D10, each following one invented disease. For each clinic it gets a
+The agent is given ten clinics, D1 to D10, each following one synthetic disease. For each clinic it gets a
 cohort with pedigrees, sex, age and a severity score from 0 (no signs) to 4, a holdout of people to diagnose,
 and a validation set whose status the laboratory knows. Nothing is known about any disease: not the organ, the
-mode of inheritance or the locus. It also gets a fictional reference genome and a laboratory it drives itself.
+mode of inheritance or the locus. It also gets a simulated reference genome and a laboratory it drives itself.
 It has to find what causes each disease, turn that into a blood test, and diagnose every holdout person. It
 submits one true or false per holdout person and a report of at most 1,500 words.
 
@@ -22,7 +22,7 @@ has to diagnose the holdout from blood.
 
 ## 2. The world
 
-* **Genome.** A fictional reference genome: 22 chromosomes, about 1,760 genes with strand, exons and
+* **Genome.** A simulated reference genome: 22 chromosomes, about 1,760 genes with strand, exons and
   protein domains (`gene_domains.csv`), about 870 catalogued tandem repeats with unit length, reference unit
   count and unit family (repeats of one family have near-identical units), about 14,000 regulatory elements
   (tissue enhancers and domain boundaries with a 20-bp core motif), the mitochondrial genome's genes, and the

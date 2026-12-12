@@ -1,7 +1,7 @@
 # D1 discovery environment
 
-A simulated genetics laboratory in which an AI agent has to find the causes of ten invented diseases and then
-diagnose people it has never seen. Everything is generated from a seed: a fictional genome, ten family
+A simulated genetics laboratory in which an AI agent has to find the causes of ten synthetic diseases and then
+diagnose people it has never seen. Everything is generated from a seed: a simulated genome, ten family
 cohorts, the hidden disease mechanisms, a laboratory that answers assay orders, and a grader that knows the
 truth. It is built as a long-horizon task for AI agents.
 
