@@ -10,9 +10,10 @@ Pure Python 3 standard library; no dependencies.
 ## The task
 
 The agent gets ten clinics, D1 to D10. Each has a cohort (pedigrees, age, sex and a severity score from 0 to
-4), a holdout of 23 to 67 people to diagnose (blood sample only, no score), and a validation set. Nothing is
-known about any disease. It also gets a reference genome (genes with protein domains, tandem repeats,
-regulatory elements, the mitochondrial genome) and a laboratory it drives itself:
+4), a holdout of 23 to 67 people to diagnose (only a blood sample is available, and the agent is not told
+whether they show signs of the disease), and a validation set. Nothing is known about any disease. It also gets
+a reference genome (genes with protein domains, tandem repeats, regulatory elements, the mitochondrial genome)
+and a laboratory it drives itself:
 
 | Assay | Window | Credits |
 |---|---|---|
